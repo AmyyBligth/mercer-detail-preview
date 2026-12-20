@@ -170,6 +170,26 @@ h2 .m>span{display:block}
 @keyframes knock{0%,60%,100%{transform:none}64%{transform:translateX(5px) rotate(4deg)}68%{transform:none}72%{transform:translateX(5px) rotate(4deg)}76%{transform:none}}
 
 
+
+/* on the job */
+.job{display:grid;gap:34px;margin-top:34px;align-items:start}
+.shot{margin:0}
+.shot .frame{position:relative;background:var(--ink);padding:10px;border-radius:26px;box-shadow:0 40px 60px -40px rgba(14,47,54,.85)}
+.shot img{width:100%;height:auto;border-radius:18px;transform:none}
+.reel{width:min(78%,340px)}
+.reel .frame{animation:tiltA 7s ease-in-out infinite}
+.flyer .frame{border-radius:8px;padding:8px;background:#fff;animation:tiltB 8s ease-in-out infinite}
+.flyer img{border-radius:3px}
+.flyer .frame::before{content:"";position:absolute;left:50%;top:-12px;width:90px;height:24px;margin-left:-45px;background:rgba(255,90,54,.75);transform:rotate(-3deg);border-radius:2px;z-index:1}
+@keyframes tiltA{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(-.6deg) translateY(-8px)}}
+@keyframes tiltB{0%,100%{transform:rotate(1.6deg) translateY(0)}50%{transform:rotate(.4deg) translateY(-6px)}}
+.shot figcaption{font-size:11px;line-height:1.6;color:var(--soft);margin-top:16px;max-width:38ch}
+.shot figcaption b{display:block;color:var(--route2);font-weight:500}
+.shot figcaption a{color:var(--ink);font-weight:500}
+.js .shot.rv .frame{clip-path:inset(0 0 100% 0 round 26px);transition:clip-path 1.3s var(--ease) .15s}
+.js .shot.rv.in .frame{clip-path:inset(-40px -40px -40px -40px)}
+@media (min-width:720px){.job{grid-template-columns:.62fr 1fr;align-items:center}.reel{width:100%}}
+
 /* cargo */
 .cargo{display:grid;gap:20px;margin-top:34px}
 .supply{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -443,8 +463,27 @@ footer{padding:70px 0 0;overflow:hidden}
   </section>
 
 
+
+  <!-- ON THE JOB -->
+  <section id="onjob" data-stop="2" style="padding-top:10px">
+    <div class="wrap">
+      <p class="eyebrow mono">ON THE JOB · FROM @MERCERMOBILEDETAIL</p>
+      <h2><span class="m"><span>Seen at a</span></span><span class="m"><span>driveway near you.</span></span></h2>
+      <div class="job">
+        <figure class="shot reel rv">
+          <div class="frame"><img src="assets/reel-foam-suv-640x1136.webp" width="640" height="1136" loading="lazy" decoding="async" alt="The detailer stands next to a red SUV covered in foam, holding a foam sprayer, with his open work trailer behind him."></div>
+          <figcaption class="mono"><b>REEL · 13 MAY 2026</b>Foam bath on a red SUV, the work trailer open behind him. <a href="https://www.instagram.com/p/DYR7qceA5iW/" target="_blank" rel="noopener">See it on Instagram</a></figcaption>
+        </figure>
+        <figure class="shot flyer rv">
+          <div class="frame"><img src="assets/flyer-services-960.webp" width="960" height="1199" loading="lazy" decoding="async" alt="Mercer Mobile Detail flyer: before and after photos of floor mats, wheels and an engine bay, with the list of services and the phone number."></div>
+          <figcaption class="mono"><b>POST · JUNE 2024</b>His own flyer: before and after on mats, wheels and an engine bay. <a href="https://www.instagram.com/p/C7yw14SOgDl/" target="_blank" rel="noopener">See it on Instagram</a></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
   <!-- CARGO -->
-  <section id="cargo" data-stop="2" style="padding-top:10px">
+  <section id="cargo" data-stop="3" style="padding-top:10px">
     <div class="wrap">
       <p class="eyebrow mono">WHAT RIDES ALONG</p>
       <h2><span class="m"><span>The whole shop,</span></span><span class="m"><span>packed to go.</span></span></h2>
@@ -471,7 +510,7 @@ footer{padding:70px 0 0;overflow:hidden}
   </section>
 
   <!-- VERSUS -->
-  <section id="lanes" data-stop="3" style="padding-top:20px">
+  <section id="lanes" data-stop="4" style="padding-top:20px">
     <div class="wrap">
       <div class="versus rv">
         <p class="eyebrow mono">TWO WAYS TO GET A DETAIL</p>
@@ -487,7 +526,7 @@ footer{padding:70px 0 0;overflow:hidden}
   </section>
 
   <!-- SIGN -->
-  <section id="proof" data-stop="4">
+  <section id="proof" data-stop="5">
     <div class="wrap signwrap">
       <div class="rv">
         <div class="hwsign" aria-label="Rated 5.0 on Google from 67 reviews">
@@ -506,7 +545,7 @@ footer{padding:70px 0 0;overflow:hidden}
   </section>
 
   <!-- BOOK -->
-  <section id="book" data-stop="5">
+  <section id="book" data-stop="6">
     <div class="wrap">
       <p class="eyebrow mono">BOOK THE ARRIVAL</p>
       <h2><span class="m"><span>Set the</span></span><span class="m"><span>destination.</span></span></h2>
@@ -564,7 +603,7 @@ footer{padding:70px 0 0;overflow:hidden}
   </section>
 </main>
 
-<footer id="arrive" data-stop="6">
+<footer id="arrive" data-stop="7">
   <div class="wrap">
     <div class="arrive">
       <svg class="house" viewBox="0 0 420 260" aria-hidden="true">
